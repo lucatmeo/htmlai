@@ -1,0 +1,219 @@
+.chatAi {
+  position: fixed;  
+  bottom: 60px;
+  right: 20px;
+  width: 30%;
+  @media (max-width: 1200px) {
+    width: 60%;
+  }
+  .chatAi-block.show {
+    transform: scale(1, 1);
+    /* scale: 1; */
+    /* height: 100%; */
+    transform-origin: right -100px;
+    overflow: hidden;
+    width: 100%;
+    /* @keyframes w {
+      0% {
+        width: 0px;
+      }
+      100% {
+        width: 100%;
+      }
+    } */
+  }
+  .chatAi-block {
+    transform: scale(0, 0);
+    /* scale: 0.6; */
+    border: 2px solid #ccc;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    
+    .form-hello {
+      .form-header {
+        .form-header-title {
+          font-weight: 600;
+          font-size: 20px;
+        }
+        .form-header-des {
+          font-size: 14px;
+        }
+      }
+      .form-body {
+        background: #ececec;
+        border-radius: 15px;
+        padding: 10px 20px;
+        legend {
+          font-weight: 600;
+          font-size: 16px;
+        }
+        .form-group {
+          label {
+            font-size: 14px;
+            font-weight: 600;
+          }
+          input {
+            border-radius: 10px;
+            padding: 8px 12px;
+            font-size: 14px;
+            border: 1px solid #ccc;
+          }
+        }
+      }
+    }
+    .form-main {
+      .form-main-header {
+        align-items: center;
+        padding-bottom: 16px;
+        gap: 4px;
+        i {
+          font-size: 20px;
+          padding: 8px 16px;
+          cursor: pointer;
+          border-radius: 8px;
+        }
+        @media (hover: hover) {
+          i:hover {
+            background: #cccccc2a;
+          }
+          i:active {
+            box-shadow: 0 0 1px 2px #bebebe;
+          }
+        }
+        .form-main-header-text {
+          legend {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 1.2;
+          }
+          p {
+            margin: 0;
+            font-size: 14px;
+          }
+        }
+      }
+      .form-main-chat {
+        background-color: rgb(249 249 251 / 1);
+        height: 400px;
+        overflow-y: scroll;
+        padding: 20px 4px 20px 15px;
+        .form-main-chat-block {
+          list-style-type: none;
+          margin: 0;
+          padding: 0;
+          li {
+            font-size: 14px;
+            color: white;
+            text-wrap: wrap;
+            display: block;
+            span {
+              position: relative;
+              margin-bottom: 10px;
+              display: inline-block;
+              padding: 10px 20px;
+              border-radius: 20px;
+              max-width: 90%;
+            }
+          }
+          .admin {
+            text-align: right;
+            span {
+              background: red;
+            }
+          }
+          .user {
+            text-align: right;
+            span {
+              background: blue;
+            }
+          }
+          .botai span {
+            background: #ccc;
+            color: black;
+          }
+        }
+      }
+      .form-main-insearch {
+        padding-top: 16px;
+        .form-main-insearch-block {
+          border: 1px solid #ccc;
+          border-radius: 15px;
+          overflow: hidden;
+          min-height: 100%;
+          height: 48px;
+        }
+        input {
+          padding: 8px 12px;
+          border: none;
+          width: 100%;
+          outline: none;
+        }
+        textarea {
+          display: none;
+          resize: none;
+          outline: none;
+          border: none;
+          width: 100%;
+          height: 100%;
+          padding: 8px 12px;
+        }
+        button {
+          margin: 4px;
+          padding: 8px 20px;
+          border-radius: 10px;
+          border: none;
+          outline: none;
+          background: blue;
+          color: white;
+          position: relative;
+          span {
+            display: block;
+            width: 100%;
+            font-size: 0;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+          }
+        }
+      }
+    }
+  }
+}
+.chatAi-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  border-radius: 50px;
+  padding: 10px;
+  width: 50px;
+  height: 50px;
+  overflow: hidden;
+  .chatAi-btn-close {
+    transform: translateX(20px);
+    transition: transform .3s ease ;
+  }
+}
+.chatAi-btn:not(.collapse) {
+  .chatAi-btn-close {
+    display: none;
+  }
+}
+.chatAi-btn[aria-expanded="true"] {
+  .chatAi-btn-close {
+    display: block;
+    transform: translate(0);
+  }
+  .chatAi-btn-active {
+    display: none;
+  }
+}
+/* icon */
+.lets-icons--send-hor-fill::after {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  vertical-align: -0.125em;
+  content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='m6.998 10.247l.435.76c.277.485.415.727.415.993s-.138.508-.415.992l-.435.761c-1.238 2.167-1.857 3.25-1.375 3.788c.483.537 1.627.037 3.913-.963l6.276-2.746c1.795-.785 2.693-1.178 2.693-1.832s-.898-1.047-2.693-1.832L9.536 7.422c-2.286-1-3.43-1.5-3.913-.963s.137 1.62 1.375 3.788'/%3E%3C/svg%3E");
+}

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <title>ChatAI</title>
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' d='m40.705 27.607l-5.07-2.928a12.81 12.81 0 0 1-6.404-11.091V7.73a5.23 5.23 0 0 0-5.23-5.23h0a5.23 5.23 0 0 0-5.23 5.23v5.856c0 4.576-2.44 8.804-6.403 11.092l-5.073 2.928a5.23 5.23 0 0 0-1.914 7.144h0a5.23 5.23 0 0 0 7.144 1.914l5.072-2.928a12.81 12.81 0 0 1 12.807 0l5.072 2.928a5.23 5.23 0 0 0 7.143-1.914h0a5.23 5.23 0 0 0-1.914-7.144Z' stroke-width='1'/%3E%3Cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' d='m7.295 20.394l5.07 2.927a12.81 12.81 0 0 1 6.404 11.091v5.858a5.23 5.23 0 0 0 5.23 5.23h0a5.23 5.23 0 0 0 5.23-5.23v-5.856c0-4.576 2.44-8.804 6.403-11.092l5.073-2.928a5.23 5.23 0 0 0 1.914-7.144h0a5.23 5.23 0 0 0-7.144-1.914l-5.072 2.928a12.81 12.81 0 0 1-12.807 0l-5.072-2.928a5.23 5.23 0 0 0-7.143 1.914h0a5.23 5.23 0 0 0 1.914 7.144' stroke-width='1'/%3E%3Ccircle cx='24' cy='24' r='2.5' fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='4'/%3E%3C/svg%3E">
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+    integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+  <!-- Icon Boostrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+  <section class="chatAi">
+    <div class="chatAi-block p-3 mb-4 collapse" id="formChat">
+      <form class="form-block-1" id="form-1">
+        <fieldset class="form-hello">
+          <div class="form-header">
+            <h2 class="form-header-title">Xin chào</h2>
+            <p class="form-header-des">Bạn đang có bất kỳ câu hỏi nào về [Sản phẩm/Dịch vụ ]? Hãy chọn 'Trò chuyện với
+              chúng tôi' để kết nối trực tiếp với một chuyên viên hỗ trợ.</p>
+          </div>
+          <div class="form-body">
+            <legend>Thông tin của bạn</legend>
+            <div class="form-group">
+              <label class="w-100" for="fname">Họ tên</label>
+              <input class="w-100" type="text" id="fname" name="fname" required
+                placeholder="Họ tên của bạn[Nguyễn Văn Nam]">
+            </div>
+            <div class="form-group">
+              <label class="w-100" for="fphone">Số điện thoại</label>
+              <input class="w-100" type="tel" id="fphone" name="fphone" required placeholder="+84 123 456 789"
+                pattern="[0-9\s]{10,11}">
+            </div>
+            <div class="form-group">
+              <label class="w-100" for="femail">Email</label>
+              <input class="w-100" type="email" id="femail" name="femail" required placeholder="exp@gmail.com">
+            </div>
+            <div class="form-footer text-center">
+              <button class="btn btn-primary" id="form-infor" type="submit" data-toggle="collapse"
+                data-target="#form-2">Chat với AI</button>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+      <form action="" class="form-block-2 collapse" id="form-2">
+        <fieldset class="form-main">
+          <div class="form-main-header d-flex">
+            <i class="bi bi-chevron-left" id="back"></i>
+            <div class="form-main-header-text">
+              <legend>Góc hỗ trợ</legend>
+              <p>AI meme đã sãng sàng phục vụ</p>
+            </div>
+          </div>
+          <div class="form-main-chat">
+            <ul class="form-main-chat-block" id="form-main-chat-block">
+              <li class="admin">
+                <span>Xin chào</span>
+              </li>
+              <li class="user">
+                <span>Xin chào</span>
+              </li>
+              <li class="botai">
+                <span>Xin chào Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis suscipit, eius, sit nemo
+                  voluptas repellendus quasi quo eligendi consectetur ipsam quidem earum exercitationem quaerat, id
+                  delectus ipsa ex mollitia asperiores.</span>
+              </li>
+              <li class="botai">
+                <span>Xin chào Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis suscipit, eius, sit nemo
+                  voluptas repellendus quasi quo eligendi consectetur ipsam quidem earum exercitationem quaerat, id
+                  delectus ipsa ex mollitia asperiores.</span>
+              </li>
+              <li class="botai">
+                <span>Xin chào Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis suscipit, eius, sit nemo
+                  voluptas repellendus quasi quo eligendi consectetur ipsam quidem earum exercitationem quaerat, id
+                  delectus ipsa ex mollitia asperiores.</span>
+              </li>
+              <li class="botai">
+                <span>Xin chào Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis suscipit, eius, sit nemo
+                  voluptas repellendus quasi quo eligendi consectetur ipsam quidem earum exercitationem quaerat, id
+                  delectus ipsa ex mollitia asperiores.</span>
+              </li>
+              <li class="botai">
+                <span>Xin chào Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis suscipit, eius, sit nemo
+                  voluptas repellendus quasi quo eligendi consectetur ipsam quidem earum exercitationem quaerat, id
+                  delectus ipsa ex mollitia asperiores.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="form-main-insearch">
+            <div class="form-main-insearch-block d-flex">
+              <input type="text" id="coding" name="interest" value="" placeholder="Nhập tin nhắn của bạn..." required>
+              <!-- <textarea id="message" name="message" placeholder="Nhập nội dung tại đây..." required></textarea> -->
+              <button class="form-btn btn btn-primary" type="submit">
+                <span class="lets-icons--send-hor-fill"></span>
+              </button>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+    </div>
+  </section>
+  <button class="chatAi-btn btn btn-primary" data-toggle="collapse" data-target="#formChat" type="submit" id="btn-chat">
+    <svg class="chatAi-btn-active" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+      class="bi bi-chat-fill" viewBox="0 0 16 16">
+      <path
+        d="M8 15c4.418 0 8-3.134 8-7s-3.582-7-8-7-8 3.134-8 7c0 1.76.743 3.37 1.97 4.6-.097 1.016-.417 2.13-.771 2.966-.079.186.074.394.273.362 2.256-.37 3.597-.938 4.18-1.234A9 9 0 0 0 8 15" />
+    </svg>
+    <svg class="chatAi-btn-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+      class="bi bi-x" viewBox="-1 0 16 16">
+      <path
+        d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708" />
+    </svg>
+  </button>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const btnFormInfor = document.getElementById("form-infor");
+      const btnBack = document.getElementById("back");
+
+      const form1 = document.getElementById("form-1");
+      const form2 = document.getElementById("form-2");
+
+      // Sự kiện click nút "Chat với AI"
+      btnFormInfor.addEventListener("click", function (e) {
+        // e.preventDefault(); // Ngăn chặn submit form
+        form1.classList.add("collapse");
+      });
+
+      // Sự kiện click nút "Back"
+      btnBack.addEventListener("click", function () {
+        form1.classList.remove("collapse");
+        form2.classList.remove("show");
+      });
+      // $("#btn-chat").click(function () {
+      //   $(".chatAi-block").css("-webkit-animation", "scale-up-br 0.4s cubic-bezier(0.390, 0.575, 0.565, 1.000) both");
+      //   $(".chatAi-block").css("animation", "scale-up-br 0.4s cubic-bezier(0.390, 0.575, 0.565, 1.000) both");
+      // });
+    });
+  </script>
+  <!-- <script src="http://localhost:3000/widget/chat_widget.js" data-bot="demo12.com"></script> -->
+  <!-- Optional JavaScript -->
+  <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+    integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+    crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
+    integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
+    crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+    integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
